@@ -1,4 +1,3 @@
-.env*
 __pycache__/
 *.pyc
 .venv/
@@ -8,3 +7,5 @@ logs/
 *.log
 .DS_Store
 for_me.txt
+config.bat
+node_modules
