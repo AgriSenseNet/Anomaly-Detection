@@ -2,6 +2,11 @@
 # Runs daily to compute feature aggregates from raw sensor readings
 # Output goes to daily_features table — used by all ML models
 
+import utils.net
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import psycopg2
 from dotenv import load_dotenv
 import os
