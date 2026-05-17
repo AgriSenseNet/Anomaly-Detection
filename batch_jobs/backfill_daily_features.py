@@ -7,6 +7,8 @@ Run from the project root:
 Uses the same DB credentials and logic as batch_features.py.
 """
 
+import utils.transport
+import utils.session
 import os
 import sys
 from datetime import date
